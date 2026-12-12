@@ -196,3 +196,5 @@ Static tests do not prove runtime LLM behavior, and behavioral artifacts do not 
 [MIT](LICENSE) © 2026 Haoqi Luo.
 
 This project provides general research tooling, not personalized investment advice.
+
+Independent project by Haoqi Luo. I chose the question, checked the data and results, and decided the conclusions. AI coding tools helped with the implementation.
